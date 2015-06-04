@@ -25,5 +25,5 @@ Now you can install the ULAM compiler. Go to the /home/user/ULAM/ulam1/. Type th
 make clean
 make
 ```
-If it throws out errors, there may be some missing dependencies. Open your package manager (for example, here we use Synaptic), and make sure you have installed libcapture-tiny-perl. TODO:add image
+If it throws out errors, there may be some missing dependencies. Open your package manager (for example, here we use Synaptic), and make sure you have installed libcapture-tiny-perl. ![](https://drive.google.com/open?id=0B-REzuSYw-dDRVh2SWFvVFFleWc&authuser=0)
 Once you get all the packages installed, try the make again. Welcome to the land of ULAM. This [portal](program_ulam) will take you to a tour of ULAM programming.
