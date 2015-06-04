@@ -14,7 +14,7 @@ Now you can install the MFM. Go to the /home/user/MFM/. Type the make command.
 make clean
 make
 ```
-If it throws out errors, there may be some dependencies lacked that caused these errors. Go to the  install SDL section of [[dev:clone_from_github|Clone from github]] to check these packages are installed. 
+If it throws out errors, there may be some dependencies lacked that caused these errors. We need to [start from scratch ](Install MFM from scratch). Especially refer to the  **install SDL** section to check these packages are installed. 
 
 ## check your MFM 
 Go to the /home/user/MFM/. Type the mfms command.
@@ -23,4 +23,3 @@ Go to the /home/user/MFM/. Type the mfms command.
 ```
 The Movable Feast Machine should show up. 
 
-If something goes wrong at the compiling or testing, then we need to [start from scratch ](Install MFM from scratch).
