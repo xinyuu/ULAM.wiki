@@ -1,5 +1,5 @@
 # Install ULAM 
-If you have installed MFM, you are now ready to install ULAM. This is a new powerful language to develop elements in the MFM environment. If you don't have MFM, you need to go back and have [MFM installed](install_latest_MFM) first.
+If you have installed MFM, you are now ready to install ULAM. This is a new powerful language to develop elements in the MFM environment. If you don't have MFM, you need to go back and have [MFM installed](install MFM guide) first.
 
 ## Clone the ULAM Repository 
 
