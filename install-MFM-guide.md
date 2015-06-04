@@ -14,7 +14,7 @@ Now you can install the MFM. Go to the /home/user/MFM/. Type the make command.
 make clean
 make
 ```
-If it throws out errors, there may be some dependencies lacked that caused these errors. We need to [start from scratch ](Install MFM from scratch). Especially refer to the  **install SDL** section to check these packages are installed. 
+If it throws out errors, there may be some dependencies lacked that caused these errors. We need to [install MFM  from scratch ](Install MFM from scratch). Especially refer to the  **install SDL** section to check these packages are installed. 
 
 ## check your MFM 
 Go to the /home/user/MFM/. Type the mfms command.
