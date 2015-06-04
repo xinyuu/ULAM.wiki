@@ -1,4 +1,4 @@
-## Cloning From Github 
+### Cloning From Github 
 
 To make your own Elements, you will need to download and build the MFM software from source. It is kept on a git repo at Github.
 
@@ -6,14 +6,14 @@ Cloning the repo from Github seems relatively straight forward, but there are so
 
 **Note:** This tutorial is performed on Ubuntu 14.04 . Your installation procedure may vary.
 
-## Update lists of packages 
+### Update lists of packages 
 First, make sure that lists of packages are up-to-date
 
 ```
 sudo apt-get update
 ```
 
-## Install git 
+### Install git 
 
 You will need to install **git**. This can be done with a package manager, such as **apt-get**:
 
@@ -21,7 +21,7 @@ You will need to install **git**. This can be done with a package manager, such 
 sudo apt-get install git
 ```
 
-## Install g++ 
+### Install g++ 
 
 You will need **g++**, a c++ compiler, in order to build the software. Simply use your package manager to download it:
 
@@ -29,7 +29,7 @@ You will need **g++**, a c++ compiler, in order to build the software. Simply us
 sudo apt-get install g++
 ```
 
-## Clone the Repository 
+### Clone the Repository 
 
 Next, you will need to clone the codebase to your computer. To do this, browse to the folder which you would like to contain the repo and clone:
 
@@ -37,7 +37,7 @@ Next, you will need to clone the codebase to your computer. To do this, browse t
 git clone https://github.com/DaveAckley/MFM
 ```
 
-## Install SDL 
+### Install SDL 
 
 The MFM software uses SDL to render to a window, play audio, and render fonts.
 
@@ -60,7 +60,7 @@ sudo apt-get install libsdl-mixer1.2-dev
 sudo apt-get install libsdl-ttf2.0-dev
 ```
 
-## Build MFMv2 
+### Build MFMv2 
 
 Now that you have installed all of the dependencies that you need, you can build the MFM software. Simply navigate to the main folder and type:
 
