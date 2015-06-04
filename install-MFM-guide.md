@@ -22,4 +22,4 @@ Go to the /home/user/MFM/. Type the mfms command.
 ./bin/mfms
 ```
 The Movable Feast Machine should show up. 
-
+[[https://github.com/xinyuu/uimage/blob/master/mfms_start.png|width=600px]]
