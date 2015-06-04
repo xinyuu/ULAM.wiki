@@ -34,12 +34,12 @@ On the left is a screenshot of the mfms simulator at startup  . The simulator is
 
 On the right, we use the `t command` to show the palette. The colors are elements. The pencil tool is selected by default. We can draw a dot or a line of `Atom of an element` use the pencil tool. For short, we will use `Atom` instead of `Atom of an element` in the following tutorial. If we want to draw or delete atoms in a big area, we can use the brush or eraser tool. The rightmost button also allow us to change the size of our brush and eraser. We can use two colors at one time. In this screenshot, we can draw back `Empty` atom with left-clicks, and white `Wall` atom with the right-clicks.
 
-[[https://github.com/xinyuu/uimage/blob/master/mfms_start.png|width=300px]][[https://github.com/xinyuu/uimage/blob/master/mfms_t.png|width=222px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_start.png|width=300px]][[https://github.com/xinyuu/uimage/blob/master/mfms_t.png|width=242px]]
 
 Two other useful panels are `logs` and `statistics and settings`. They are brought up by `l command` and `i command` respectively. We can demonstrate the use of these two panels later in the tutorial.
 
 ##### experiment the First element 
 To place a `First` atom, select it from the palette and left-click on the canvas. To start or pause the simulation, use the `SPACE command`. The following screenshots shows the behavior of `First`. At 0.000 kAEPS there is only 1.0 First atom on the canvas. At 0.025 kAEPS, the `First` grows westward. There are 10 of them on the canvas. At 0.505 kAEPS, the `First` stops growing because they hit the west border. There are 67.4 atoms on the canvas. Why 0.4 atoms?  
-[[https://github.com/xinyuu/uimage/blob/master/mfms_First_0001kps.png|width=202px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0025kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0505.png|width=202px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_First_0001kps.png|width=201px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0025kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0505.png|width=201px]]
 
 From the left to the right, these pictures shows a sequence of how `First` grows to the west.
