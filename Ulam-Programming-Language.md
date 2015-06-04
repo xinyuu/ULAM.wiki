@@ -14,3 +14,9 @@ In ULAM, as in many (but not all) object-oriented languages, there is a strong d
 In ULAM, we capitalize the first letter of **all** *Type* names.  Type names include the names of the elements we write, such as the element `First` below, as well as 'primitive' types like `Int`, `Bool`, and `Void`.   
 
 Similarly, the first letter of every variable name, and of the name of every function or method (both terms mean the same thing in ULAM), must be a **lowercase** letter.   So examples of legal variable or function names could include `i`, `count`, `isInitted`, or `cMAX_VALUE`, but not `IsInitted`, `Reset`, or `MAX_VALUE`. 
+
+#### EventWindow Indices 
+
+Left is an unlabeled EventWindow. Right is its correspond indices. Sites are labeled from 1 to 40. The center is **0**.
+
+[[https://github.com/xinyuu/uimage/blob/master/ew.png|width=300px]][[https://github.com/xinyuu/uimage/blob/master/ew_index.png|width=300px]]
