@@ -21,7 +21,9 @@ The parameters in the structured comments can specify not only the color and/or 
 
 But that's not all: We can specify *multiple* symmetries in the `\symmetries` declaration, in which case one of them will be **picked at random before *each* event**.  `Second` is an example of the most extreme case, using `all` to enable all eight flips and rotations of the axes.  With a random coordinate transformation on each event, the "west" neighbor might actually be any of the four sites immediately adjacent to the  Second atom.  Look what `Second` does:
 
-[[https://github.com/xinyuu/uimage/blob/master/mfms_first_0000kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_second_0024kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_second_0109kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_second_0217kps.png|width=200px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_first_0000kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_second_0024kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_second_0109kps.png|width=200px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_second_0174kps.png|width=200px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_second_0217kps.png|width=200px]]
 
 `Second` grows and fills the entire canvas.
   
