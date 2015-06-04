@@ -75,4 +75,4 @@ which produces output like this:
 What has happened?  How can printContext be reporting type `(E)` (for Empty) when we *know* there was an `Announcer` atom in the center of the event window -- there must have been, or else the Announcer's behave method wouldn't have been called?  The answer is that when `DebugUtils` is declared as a local variable, it is not associated with the atom at the center of the event window, it is associated with a scratch atom living on the function call stack, that happens to have type Empty.
 
 Many `*Utils` methods never examine their `self` object so this difference is moot.  For example, neither `EventWindow` nor  `Random` (both size 0 quarks) do.  But some do, and
-following the **Make `*Utils` data members** ensures that all `*Utils` method calls will be associated with caller's underlying storage, which is almost always either what you want, or of no harm.
+following the **Make`*Utils` data members** ensures that all `*Utils` method calls will be associated with caller's underlying storage, which is almost always either what you want, or of no harm.
