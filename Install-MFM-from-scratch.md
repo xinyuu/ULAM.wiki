@@ -1,6 +1,6 @@
 # Cloning From Github 
 
-To make your own [[Components:Element]]s, you will need to download and build the MFM software from source. It is kept on a git repo at Github.
+To make your own Elements, you will need to download and build the MFM software from source. It is kept on a git repo at Github.
 
 Cloning the repo from Github seems relatively straight forward, but there are some dependencies that need to be installed in order to get the source to build. Here is a full tutorial describing how to build the MFM software from the source.
 
