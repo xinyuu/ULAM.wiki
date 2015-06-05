@@ -1,0 +1,3 @@
+**Q:** If the value of an myUnary5 is `1`, does it mean the possible bits that myUnary5 holds could be '00001', '00010', '00100', '01000' and '10000'?   
+
+**A: 30-May-2015 02:56:33PM-0600: ** Yes, a `Unary` value that contains a single 'on' bit will have value `1`, regardless of its position.  So, for example, in a `Unary(3)`, there is only one representation of *zero* (`000`), and one representation of *three* (`111`), but there are three possible representations for *one* (`001`, `010`, `100`) and three representations for *two* (`110`, `101`, `011`).  Only the number of one bits (known as the 'population count' or 'popcount') matters in determining a `Unary` value.
