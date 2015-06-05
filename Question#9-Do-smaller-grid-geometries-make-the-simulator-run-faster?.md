@@ -1,6 +1,6 @@
 **Q:** **Thank you!** That's better than drawing `Walls` by hand. The right side is the resized MFM simulator by {2C2}. And isn't the smaller simulator running faster?
 
-[[https://github.com/xinyuu/uimage/blob/master/mfms_SignalRequest_2.9.png|width=250px]][[https://github.com/xinyuu/uimage/blob/master/mfms_resize.png|width=250px]]
+[[https://github.com/xinyuu/uimage/blob/master/mfms_SignalRequest_2.9.png|width=250px]][[https://github.com/xinyuu/uimage/blob/master/mfms_resize.png|width=252px]]
 
 
 
