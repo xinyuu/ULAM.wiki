@@ -39,7 +39,7 @@ On the right, we use the `t command` to show the palette. The colors are element
 Two other useful panels are `logs` and `statistics and settings`. They are brought up by `l command` and `i command` respectively. We can demonstrate the use of these two panels later in the tutorial.
 
 ##### experiment the First element 
-To place a `First` atom, select it from the palette and left-click on the canvas. To start or pause the simulation, use the `SPACE command`. The following screenshots shows the behavior of `First`. At 0.000 kAEPS there is only 1.0 First atom on the canvas. At 0.025 kAEPS, the `First` grows westward. There are 10 of them on the canvas. At 0.505 kAEPS, the `First` stops growing because they hit the west border. There are 67.4 atoms on the canvas. Why 0.4 atoms?  
+To place a `First` atom, select it from the palette and left-click on the canvas. To start or pause the simulation, use the `SPACE command`. The following screenshots shows the behavior of `First`. At 0.000 kAEPS there is only 1.0 First atom on the canvas. At 0.025 kAEPS, the `First` grows westward. There are 10 of them on the canvas. At 0.505 kAEPS, the `First` stops growing because they hit the west border. There are 67 atoms on the canvas, or 0.4%  
 [[https://github.com/xinyuu/uimage/blob/master/mfms_First_0001kps.png|width=201px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0025kps.png|width=200px]][[https://github.com/xinyuu/uimage/blob/master/mfms_First_0505.png|width=201px]]
 
 From the left to the right, these pictures shows a sequence of how `First` grows to the west.
