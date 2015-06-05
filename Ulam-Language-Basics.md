@@ -19,6 +19,6 @@ Similarly, the first letter of every variable name, and of the name of every fun
 
 Left is an unlabeled EventWindow. Right is its correspond indices. Sites are labeled from 1 to 40. The center is **0**.
 
-[[https://github.com/xinyuu/uimage/blob/master/ew.png|width=300px]][[https://github.com/xinyuu/uimage/blob/master/ew_index.png|width=300px]]
+[[https://github.com/xinyuu/uimage/blob/master/ew.png|width=230px]][[https://github.com/xinyuu/uimage/blob/master/ew_index.png|width=230px]]
 
 There are some Examples to show how we create elements by the ULAM language.
