@@ -1,0 +1,3 @@
+**Q:** We can override some properties of an element, such as its color, when we were programming C++ to create elements on the MFM. How can we do the same thing in ULAM? I want to create two types of Res with different colors. (This is a simplification of the Aura and Medicine element. Later I will convert them to real Aura and Medicine)  
+
+**A: 28-May-2015 01:04:05PM-0600** There was a getColor() special function to allow the ULAM programmer to determine atom colors at runtime, but that mechanism is currently broken by the in-progress Site redesign efforts.  Hope for getColor or some replacement to reappear within a week!
