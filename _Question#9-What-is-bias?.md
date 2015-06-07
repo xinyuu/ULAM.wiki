@@ -1,3 +1,7 @@
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://www.javascriptsource.com -->
 **Q:** **Thank you!** In the *Request and Signal* interactions, we sometimes observed some area of the simulator is more *busy* than other areas. There are more `swaps` occurring in such locations. This doesn't help `Requests` find the `Provider` more efficiently because they will be swapped back and forth and it seems sometimes they are stuck here. I remember this is similar to some elements we saw in class that would prefer some particular direction rather than diffuse randomly. Here is my code for swapping.
 ```
   Void catchRequest(){
