@@ -7,3 +7,4 @@
   * [Can I go through every sites of an EventWindow?](https://github.com/xinyuu/ULAM/wiki/_Question%237-How-to-access-each-site-within-a-EventWindow%3F)
   * [Can I use a smaller MFM simulator?](https://github.com/xinyuu/ULAM/wiki/_Question%238-How-to-change-the-size-of-the-MFM-simulator%3F)
   * [Does smaller simulator run faster?](https://github.com/xinyuu/ULAM/wiki/_Question%239-Do-smaller-grid-geometries-make-the-simulator-run-faster%3F)
+  * [What is bias or asymmetry?](https://github.com/xinyuu/ULAM/wiki/_Question%239-What-is-bias%3F)
