@@ -15,7 +15,7 @@ We're just getting started here.
   * [ULAM conventions](https://github.com/xinyuu/ULAM/wiki/ULAM-Language-Conventions)
 
 ## Example Codes  
-  * [First Element](https://github.com/xinyuu/ULAM/wiki/Example%231-First-Element)
+  * [First Element](https://github.com/xinyuu/ULAM/wiki/_Example%231-First-Element)
   * [Second Element](https://github.com/xinyuu/ULAM/wiki/Example%232-Second-element)
   * [Third Element](https://github.com/xinyuu/ULAM/wiki/Example%233-Third-element)
   * [Flip Element](https://github.com/xinyuu/ULAM/wiki/Example%234-Flip-element)
