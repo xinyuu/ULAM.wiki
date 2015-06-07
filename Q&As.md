@@ -1,4 +1,4 @@
-## Questions
+## Q&As
   * [What is the range of Unary?](https://github.com/xinyuu/ULAM/wiki/_Question%231-the-range-of-Unary)
   * [How much bits Unary uses?](https://github.com/xinyuu/ULAM/wiki/_Question%232-the-bits-in-Unary)
   * [Can I dynamically change color of atoms?](https://github.com/xinyuu/ULAM/wiki/_Question%233-Dynamic-atom-coloring)
