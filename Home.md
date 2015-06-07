@@ -7,12 +7,12 @@ We're just getting started here.
   * [Appendix B: Grammar](https://github.com/xinyuu/ULAM/wiki/Appendix-B:-Grammar)
 
 ## Install Guide
-  * [Install MFM from scratch](https://github.com/xinyuu/ULAM/wiki/Install-MFM-from-scratch).
-  * [Install ULAM compiler](https://github.com/xinyuu/ULAM/wiki/Install-guide-for-ULAM)
+  * [Install MFM from scratch](https://github.com/xinyuu/ULAM/wiki/_Install-MFM-from-scratch).
+  * [Install ULAM compiler](https://github.com/xinyuu/ULAM/wiki/_Install-guide-for-ULAM)
 
 ## Language 
-  * [ULAM Basics](https://github.com/xinyuu/ULAM/wiki/Ulam-Language-Basics)
-  * [ULAM conventions](https://github.com/xinyuu/ULAM/wiki/ULAM-Language-Conventions)
+  * [ULAM Basics](https://github.com/xinyuu/ULAM/wiki/_Ulam-Language-Basics)
+  * [ULAM conventions](https://github.com/xinyuu/ULAM/wiki/_ULAM-Language-Conventions)
 
 ## Example Codes  
   * [First Element](https://github.com/xinyuu/ULAM/wiki/_Example%231-First-Element)
